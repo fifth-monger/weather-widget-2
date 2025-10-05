@@ -63,7 +63,7 @@ main {
   gap: 0.13em;
   white-space: nowrap;
   line-height: 1;
-  font-size: clamp(56px, 10vw, 140px);
+  font-size: clamp(56px, 10vw, 90px);
 }
 .temp-emoji {
   font-size: 0.65em;
