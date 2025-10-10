@@ -54,8 +54,10 @@ main {
 .weather-conditions {
   white-space: nowrap;
 }
-.weather-app-details strong {
+.humidity,
+.windSpeed {
   color: #ff677d;
+  font-weight: bold;
 }
 .large-temperature-display {
   display: flex;

@@ -1,10 +1,50 @@
 function refreshWeather(response) {
-  let temperatureElement = document.querySelector("#temp-main");
-  let temperature = response.data.temperature.current;
   let cityElement = document.querySelector("#city");
+  let timeElement = document.querySelector("#time");
+  let descriptionElement = document.querySelector("#description");
+  let humidityElement = document.querySelector("#humidity");
+  let windElement = document.querySelector("#windSpeed");
+  let date = new Date(response.data.time * 1000);
+  let temperatureElement = document.querySelector("#tempMain");
+  let temperature = response.data.temperature.current;
 
   cityElement.innerHTML = response.data.city;
+  timeElement.innerHTML = formatDate(date);
+  descriptionElement.innerHTML = response.data.condition.description;
+  humidityElement.innerHTML = `${response.data.temperature.humidity}%`;
+  windElement.innerHTML = `${response.data.wind.speed}m/h`;
   temperatureElement.innerHTML = Math.round(temperature);
+
+  console.log(response.data);
+}
+
+function formatDate(date) {
+  let hours = date.getHours();
+  let minutes = date.getMinutes();
+  let days = [
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+  ];
+  let day = days[date.getDay()];
+  let ampm = "AM";
+  if (hours >= 12) {
+    ampm = "PM";
+  }
+  if (hours > 12) {
+    hours = hours - 12;
+  }
+  if (hours === 0) {
+    hours = 12;
+  }
+  if (minutes > 10) {
+    minutes = `0${minutes}`;
+  }
+  return `${day} ${hours}:${minutes} ${ampm}`;
 }
 
 function searchCity(city) {

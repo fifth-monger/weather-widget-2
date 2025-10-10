@@ -10,6 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Fredoka:wdth,wght@75..125,300..700&family=Quicksand:wght@300..700&display=swap"
       rel="stylesheet"
     />
+
     <title>Kawaii Weather App</title>
     <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
   </head>
@@ -32,17 +33,18 @@
           <div>
             <h1 class="weather-app-city" id="city"></h1>
             <p class="weather-app-details">
-              Wednesday 06:30, sunny
+              <span id="time"></span>,
+              <span id="description"></span>
               <br />
-              <span class="weather-conditions"
-                >Humidity: <strong>24% </strong>, Wind:
-                <strong>2m/h</strong></span
-              >
+              <span class="weather-conditions">
+                Humidity: <span class="humidity" id="humidity"></span>, Wind:
+                <span class="windSpeed" id="windSpeed"></span>
+              </span>
             </p>
           </div>
           <div class="large-temperature-display">
-            <span class="temp-emoji">☀</span>
-            <span class="temp-main" id="temp-main"></span>
+            <span class="temp-emoji" id="tempEmoji">☀</span>
+            <span class="temp-main" id="tempMain"></span>
             <span class="temp-unit">°F</span>
           </div>
         </div>
