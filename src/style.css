@@ -67,9 +67,9 @@ main {
   line-height: 1;
   font-size: clamp(56px, 10vw, 90px);
 }
-.temp-emoji {
-  font-size: 0.65em;
-  transform: translateY(-0.2em);
+.temp-icon {
+  width: 0.9em;
+  transform: translateY(0.1 em);
 }
 .temp-main {
   font-size: 1.1em;

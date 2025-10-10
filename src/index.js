@@ -5,6 +5,7 @@ function refreshWeather(response) {
   let humidityElement = document.querySelector("#humidity");
   let windElement = document.querySelector("#windSpeed");
   let date = new Date(response.data.time * 1000);
+  let iconElement = document.querySelector("#tempIcon");
   let temperatureElement = document.querySelector("#tempMain");
   let temperature = response.data.temperature.current;
 
@@ -13,9 +14,8 @@ function refreshWeather(response) {
   descriptionElement.innerHTML = response.data.condition.description;
   humidityElement.innerHTML = `${response.data.temperature.humidity}%`;
   windElement.innerHTML = `${response.data.wind.speed}m/h`;
+  iconElement.innerHTML = `<img src="${response.data.condition.icon_url}" class="temp-emoji" />`;
   temperatureElement.innerHTML = Math.round(temperature);
-
-  console.log(response.data);
 }
 
 function formatDate(date) {
@@ -41,7 +41,7 @@ function formatDate(date) {
   if (hours === 0) {
     hours = 12;
   }
-  if (minutes > 10) {
+  if (minutes < 10) {
     minutes = `0${minutes}`;
   }
   return `${day} ${hours}:${minutes} ${ampm}`;
