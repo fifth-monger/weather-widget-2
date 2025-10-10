@@ -72,12 +72,12 @@ main {
   transform: translateY(-0.1em);
 }
 .temp-main {
-  font-size: 1.2em;
+  font-size: 1.1em;
   transform: translateY(-0.2em);
 }
 .temp-unit {
-  font-size: 0.38em;
-  transform: translateY(-2em);
+  font-size: 0.4em;
+  transform: translateY(-1.75em);
 }
 
 footer {
