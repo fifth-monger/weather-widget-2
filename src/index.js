@@ -14,7 +14,7 @@ function refreshWeather(response) {
   descriptionElement.innerHTML = response.data.condition.description;
   humidityElement.innerHTML = `${response.data.temperature.humidity}%`;
   windElement.innerHTML = `${response.data.wind.speed}m/h`;
-  iconElement.innerHTML = `<img src="${response.data.condition.icon_url}" class="temp-emoji" />`;
+  iconElement.innerHTML = `<img src="${response.data.condition.icon_url}" class="temp-icon" />`;
   temperatureElement.innerHTML = Math.round(temperature);
 }
 
