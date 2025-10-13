@@ -93,8 +93,9 @@ main {
   line-height: 20px;
 }
 .weather-forecast-icon {
-  font-size: 33px;
-  text-align: center;
+  width: 80%;
+  display: block;
+  margin: 0 auto;
 }
 .weather-forecast-temps {
   text-align: center;

@@ -62,6 +62,12 @@ function handleSearchSubmit(event) {
   searchCity(searchInput.value);
 }
 
+function formatDay(timestamp) {
+  let date = new Date(timestamp * 1000);
+  let days = ["Mon", "Tue", "Wed", "Thurs", "Fri", "Sat", "Sun"];
+  return days[date.getDay()];
+}
+
 function getForecast(city) {
   let apiKey = "23ab4btd750623bd6a0096bbc3of4f4f";
   let apiURL = `https://api.shecodes.io/weather/v1/forecast?query=${city}&key=${apiKey}&units=imperial`;
@@ -70,21 +76,28 @@ function getForecast(city) {
 
 function displayForecast(response) {
   console.log(response.data);
-  let days = ["Tue", "Wed", "Thurs", "Fri", "Sat"];
+
   let forecastHtml = "";
-  days.forEach(function (day) {
-    forecastHtml =
-      forecastHtml +
-      `
+  response.data.daily.forEach(function (day, index) {
+    if (index < 5) {
+      forecastHtml =
+        forecastHtml +
+        `
       <div class="weather-forecast-day">
-      <div class="weather-forecast-date">${day}</div>
-      <div class="weather-forecast-icon">🌤</div>
+      <div class="weather-forecast-date">${formatDay(day.time)}</div>
+      <div >
+        <img src="${day.condition.icon_url}" class="weather-forecast-icon"  />
+      </div>
       <div class="weather-forecast-temps">
-          <div class="weather-forecast-temp"><strong>89°</strong></div>
-          <div class="weather-forecast-temp">67°</div>
+          <div class="weather-forecast-temp">
+          <strong>${Math.round(day.temperature.maximum)}°</strong></div>
+          <div class="weather-forecast-temp">
+          ${Math.round(day.temperature.minimum)}°
+          </div>
         </div>
       </div>
     `;
+    }
   });
   let forecastElement = document.querySelector("#forecast");
   forecastElement.innerHTML = forecastHtml;
