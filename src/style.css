@@ -80,6 +80,33 @@ main {
   font-size: 0.4em;
   transform: translateY(-1.75em);
 }
+.weather-forecast {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+.weather-forecast-date {
+  text-align: center;
+  color: #d5aaff;
+  font-size: 16px;
+  line-height: 20px;
+}
+.weather-forecast-icon {
+  font-size: 33px;
+  text-align: center;
+}
+.weather-forecast-temps {
+  text-align: center;
+  font-size: 16px;
+  color: #ff677d;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+.weather-forecast-temp {
+  padding: 0 6px;
+}
 
 footer {
   border-top: 1px solid #f0f7ea;
