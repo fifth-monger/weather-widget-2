@@ -65,6 +65,9 @@ main {
   font-size: 16px;
   line-height: 20px;
 }
+.weather-description {
+  flex-basis: 100%;
+}
 .weather-conditions {
   white-space: nowrap;
 }
