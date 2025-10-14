@@ -1,3 +1,9 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   background: #d3f9b5;
   font-family: "Fredoka", sans-serif;
