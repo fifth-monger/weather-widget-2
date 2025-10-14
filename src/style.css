@@ -44,7 +44,7 @@ header {
   font-weight: 600;
   border-radius: 6px;
   flex: 0 1 auto;
-  padding: 15px 60px;
+  padding: 15px clamp(16px, 4vw, 60px);
 }
 .search-form-button:hover {
   cursor: pointer;
@@ -66,7 +66,8 @@ main {
   line-height: 20px;
 }
 .weather-description {
-  flex: nowrap;
+  display: inline-block;
+  white-space: nowrap;
 }
 .weather-conditions {
   white-space: nowrap;
