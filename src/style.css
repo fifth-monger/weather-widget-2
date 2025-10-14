@@ -45,8 +45,11 @@ header {
   border-radius: 6px;
   flex: 0 1 auto;
   padding: 15px clamp(16px, 4vw, 60px);
+  transition: all 0.3s ease;
 }
 .search-form-button:hover {
+  background: #fffcb6;
+  box-shadow: 0 0 8px #fcf56f;
   cursor: pointer;
 }
 
