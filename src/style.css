@@ -56,7 +56,6 @@ main {
 .weather-app-data {
   display: flex;
   justify-content: space-between;
-  flex-wrap: wrap;
 }
 .weather-app-city {
   margin: 0;
