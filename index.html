@@ -10,6 +10,12 @@
       href="https://fonts.googleapis.com/css2?family=Fredoka:wdth,wght@75..125,300..700&family=Quicksand:wght@300..700&display=swap"
       rel="stylesheet"
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
 
     <title>Kawaii Weather App</title>
     <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
@@ -17,6 +23,19 @@
   <body>
     <div class="weather-app">
       <header>
+        <div class="title-header">
+          <div class="mascot">
+            <script
+              src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.1/dist/dotlottie-wc.js"
+              type="module"
+            ></script>
+            <dotlottie-wc
+              src="https://lottie.host/07d1a00c-a3a8-447c-87e3-8b7ca0f791c7/z9CXWUHwml.lottie"
+              autoplay
+            ></dotlottie-wc>
+          </div>
+          <div class="title">Kawaii Weather Widget</div>
+        </div>
         <form id="search-form" class="search-form">
           <input
             type="search"
@@ -56,8 +75,6 @@
         <div class="weather-forecast" id="forecast"></div>
       </main>
       <footer>
-        <em>Kawaii weather widget in progress</em> ... 🌸
-        <br />
         Created by <a href="https://github.com/fifth-monger">Victoria Garcia</a>
         • Open-sourced on
         <a href="https://github.com/fifth-monger/kawaii-weather-widget"
