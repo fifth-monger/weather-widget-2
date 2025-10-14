@@ -23,19 +23,19 @@ header {
 
 .title-header {
   display: flex;
-  gap: 10px;
+  gap: clamp(8px, 2vw, 20px);
   margin-bottom: 15px;
   align-items: center;
-  transform: translate(70px, 0px);
+  transform: translate(clamp(20px, 8vw, 60px), 0px);
+  scale: clamp(0.8, 2vw + 0.6, 1);
 }
 .mascot dotlottie-wc {
-  width: 85px;
-  height: 85px;
+  width: clamp(55px, 10vw, 85px);
+  height: clamp(55px, 10vw, 85px);
 }
 .title {
   font-family: "Pacifico", cursive;
-  font-size: 1.8rem;
-  justify-content: center;
+  font-size: clamp(1.2rem, 4vw, 1.8rem);
 }
 
 .search-form {
