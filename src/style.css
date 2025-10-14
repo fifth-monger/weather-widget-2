@@ -3,7 +3,6 @@
 *::after {
   box-sizing: border-box;
 }
-
 body {
   background: #d3f9b5;
   font-family: "Fredoka", sans-serif;
@@ -11,7 +10,7 @@ body {
 .weather-app {
   background: white;
   width: 100%;
-  max-width: 600px;
+  max-width: 750px;
   margin: 20px auto;
   padding: clamp(16px, 4vw, 30px);
   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.09);
@@ -25,7 +24,7 @@ header {
   font-family: "Quicksand", sans-serif;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 9px;
 }
 .search-form-input {
   background: #f0f7ea;
@@ -39,11 +38,12 @@ header {
 .search-form-button {
   background: #d3f9b5;
   color: #657765;
-  padding: 15px 20px;
   border: none;
   font-size: 16px;
   font-weight: 600;
   border-radius: 6px;
+  height: 50px;
+  padding: 15px 60px;
 }
 main {
   padding: 30px 0;
